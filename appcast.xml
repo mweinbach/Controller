@@ -7,6 +7,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Controller</title>
         <item>
             <title>1.0.51</title>
+            <pubDate>Sun, 13 Dec 2026 14:37:10 -0500</pubDate>
+            <link>https://github.com/mweinbach/Controller</link>
+            <sparkle:version>110</sparkle:version>
+            <sparkle:shortVersionString>1.0.51</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Long chats stay smooth on Mac, iPhone and iPad. Streaming replies, the sidebar, the activity orb, the task plan chip and the composer redraw far less while an agent works, long transcripts stay bounded as you move between chats, and the step spinner no longer redraws at 120 Hz.
+- Final replies no longer sit underneath the task plan or the usage card, and the plan and queue trays size themselves correctly the first time the composer appears. Restore to Draft stays available while you edit the queue on Mac.
+- Diffs and file views handle large changes, mixed line endings, reloads and repeated files without dropping changes, and stay correct when you switch checkouts. Git status no longer overwrites the result of an action you just finished, and Mac image previews and Quick Look keep your selection.
+- Inline `@` mentions stay accurate when text is restyled, a tag is replaced or the display changes, and mention search on iPhone and iPad cancels cleanly as you type. Large pastes are detected without slowing the composer.
+- Schedules stay in sync with the Mac that owns them, and interrupted sends recover. On iPhone and iPad, schedules, Usage reports and conversation links stay tied to the right Mac, and a sleeping Mac's cached chats appear right away without waking it. Apple Watch answers go to the right chat.
+- Antigravity, Grok, Kimi Code, Factory Droid and custom ACP agents keep each turn isolated: automatic permissions apply only to verified tools inside the workspace, cancelled prompts finish cleanly, background messages no longer interrupt a running turn, and long sessions use less memory.
+- Connect reconnects reliably after your Mac sleeps, and fixes for provider startup, turn cancellation, MCP listeners, the Command Palette search, Mermaid diagrams and code highlighting remove several rare hangs and stale results.
+
+]]></description>
+            <enclosure url="https://github.com/mweinbach/Controller/releases/download/v1.0.51+110/Controller-1.0.51+110-arm64.zip" length="255132308" type="application/octet-stream" sparkle:edSignature="eNwLYFZ1eKlmzYoqgVvPmjnPT2g72kvawJKXbiBsyWb0Oox5JQYdAip9FYjRqNfcG4x13loGI6vdUU0rXvVKCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/mweinbach/Controller/releases/download/v1.0.51+110/Controller110-109.delta" sparkle:deltaFrom="109" length="5145778" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="E6tuZwgB/dsOOvNfjRyEqV1xso4wMIdsOJKi03aXDfHoppNUr0XdHbg84W/Z3ZLLAOyOiAVky/UDMJsLgh1XAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0.51</title>
             <pubDate>Wed, 25 Nov 2026 18:50:54 -0500</pubDate>
             <link>https://github.com/mweinbach/Controller</link>
             <sparkle:version>109</sparkle:version>
@@ -42,28 +63,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
                 <enclosure url="https://github.com/mweinbach/Controller/releases/download/v1.0.51+108/Controller108-107.delta" sparkle:deltaFrom="107" length="3549566" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6TB7e09tf/9eL/OX3seUvIWTPSPWX84JyllFQHLC4F+7GdhoHXuDBFIZytE3CIHTRAK6YZW1ddGWY01t/jFCAw=="/>
             </sparkle:deltas>
         </item>
-        <item>
-            <title>1.0.51</title>
-            <pubDate>Tue, 24 Nov 2026 23:29:58 -0500</pubDate>
-            <link>https://github.com/mweinbach/Controller</link>
-            <sparkle:version>107</sparkle:version>
-            <sparkle:shortVersionString>1.0.51</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- **Edit from here & deeper search:** Rewind any sent message in place (choosing to revert or keep files in isolated worktrees) and edit your prompt before resending. Search across full thread history (`⌘F`), including older unloaded turns, match branches, pull requests, and message text in sidebar search, and cite any assistant excerpt directly into the composer as a `@quote` chip.
-- **Sidebar triage & Command Palette:** Active runs that don’t need your input now fold into a collapsible **Working** shelf on Mac and iPhone so Active stays focused on what needs attention. Settle, snooze, unpin, and archive show a 5-second Undo toast (`⌘Z` on Mac), with multi-select bulk triage, custom snooze times, editable presets, and opt-in idle auto-settle with a per-thread *Never Auto-Settle* toggle. Press `⌘K` on Mac for the new Command Palette and `⌘1–⌘9` to jump straight to inbox threads.
-- **Composer upgrades & multi-model fan-out:** Edit queued prompts in place, promote any queued prompt with *Send Now*, reorder the queue, and pick your default Queue vs. Steer follow-up mode. Large pastes (≥ 32 KiB) attach automatically as files, `↑`/`↓` recalls earlier prompts, `⌘S` stashes drafts for later, `⌘⌥⏎` sends in the background and opens a fresh draft, and *Compare Models…* launches parallel isolated worktree threads across multiple models.
-- **Inspector tabs, Git review & automatic worktree cleanup:** The Mac Inspector now opens files, diffs, PRs, subagents, and browser pages as multi-instance tabs with *Close Others* and `⇧⌘T` reopen, plus scoped per-turn and per-tool diffs. Pull request review adds per-file *Viewed* tracking, Auto-Merge, Revert PR, optional AI credit stripping, clean default-branch auto-pull, and branch naming prefixes. Settings → Worktrees adds opt-in safe automatic worktree cleanup with an audit log.
-- **Schedules, CLI, deep links & Mac polish:** View, create, pause, run now, and delete recurring schedules and `/heartbeat` prompts from Settings → **Schedules** on Mac and iPhone. Install the `controller` CLI from Settings → General (`controller .`, `controller new`, `controller run --wait`) or open prefilled drafts via `controller://new?...` deep links. Mac also adds Launch at Login, a Dock attention badge, distinct completion and needs-input sound cues, and smarter onboarding discovery for harnesses, local Git repos, and past Claude/Codex sessions.
-- **iPhone widgets, Share Extension, multi-Mac & UI polish:** iPhone and iPad add Home and Lock Screen widgets for active agents and subscription usage, an iOS Share Extension for sending links, text, images, and files straight into Controller, *Auto (Least Busy Mac)* selection with live host headroom, loopback-safe remote dev server preview forwarding, refined iPhone Duo composer/model picker/task plan chip animations, and improved Antigravity 1.5.16 native edit diffs.
-]]></description>
-            <enclosure url="https://github.com/mweinbach/Controller/releases/download/v1.0.51+107/Controller-1.0.51+107-arm64.zip" length="254813683" type="application/octet-stream" sparkle:edSignature="3WBC/pO9M+/rDKCGvDJ7rX7XPx2QsXvdiQAAMxcPdzo44jXn/Y9mdhGFkzGABk/JAdd336E07IcFosAeTSFpAQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/mweinbach/Controller/releases/download/v1.0.51+107/Controller107-106.delta" sparkle:deltaFrom="106" length="6024850" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jvWP0HA6Bwj6KF6jmWxbyyRsDRggDT3MM+mc2BXRPUY3E4jnsYuBhmcEWzgvI/sD02sq0j0e9kEvOym1+g6OCg=="/>
-            </sparkle:deltas>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: GK98Bv1zv6U0yp4UlsJ3tbPBjffjcgbiWQUPObFOom5OdxEPvx3bdyRApGXsTxoZSr3oS05C9REAqPs+MZoJDg==
-length: 9664
+edSignature: En0FYCBMbFavEl6QQyK41QHvKNtnLhvAcr8sIIUkfEReUzCFCi6NEauyiI/da9IjmiS9vc6Ti+bAVa/NyyzOCg==
+length: 8600
 -->
